@@ -1,0 +1,151 @@
+{
+  "intents": [
+    {
+      "tag": "discount_request",
+      "patterns": [
+        "Can you give me a discount on this?",
+        "Is there any discount available?",
+        "The price is too high, can you lower it?",
+        "Can you offer a better price?",
+        "Any chance of a price reduction?",
+        "That's a bit expensive, can you reduce the price?",
+        "Could you do better on the price?",
+        "Please give me some discount",
+        "The product price is so high",
+        "Can you get below this price?",
+        "What is the best price you can offer?",
+        "Can you knock off a little from the listed price?",
+        "Is the price negotiable?",
+        "I would love a better deal on this item",
+        "Can we negotiate the price down?",
+        "Do you offer bulk or festival discounts?"
+      ]
+    },
+    {
+      "tag": "counter_offer",
+      "patterns": [
+        "I can pay 47000 for this",
+        "How about 45000?",
+        "I offer 50000",
+        "Will you take 42000?",
+        "I can do 48000 if delivered by Friday",
+        "Let's meet at 49500",
+        "My counter offer is 46500",
+        "Would you accept 51000?",
+        "I'm willing to pay 44000 right now",
+        "Can we close at 49000?",
+        "How does 43500 sound?",
+        "I propose 47500 for 2 units",
+        "Make it 48500 and we have a deal",
+        "I can go up to 50500",
+        "What about 46000?",
+        "I'll pay 52000 today"
+      ]
+    },
+    {
+      "tag": "acceptance",
+      "patterns": [
+        "Deal! I accept your offer",
+        "That works for me, let's close",
+        "Okay, I will buy it at this price",
+        "Yes, that's good",
+        "I accept the counter offer",
+        "Sounds fair, let's proceed",
+        "Agreed, let's finalize the deal",
+        "Okay gonna buy it",
+        "Great, I'll take it",
+        "Yes please, that price works",
+        "We have a deal",
+        "I'm happy with this price, accept",
+        "Let's lock this in",
+        "Approved, let's close the negotiation",
+        "Fine, I accept",
+        "Perfect, I agree to the terms"
+      ]
+    },
+    {
+      "tag": "rejection",
+      "patterns": [
+        "No, that is still too expensive",
+        "Sorry, I cannot accept that price",
+        "No, I reject this offer",
+        "That's way above what I can pay",
+        "I can't buy it at that high price",
+        "No deal, the price is still too high",
+        "I have to decline your counter offer",
+        "Not acceptable, try again",
+        "Sorry I can't do that",
+        "That discount is not enough",
+        "No thanks, that's too steep",
+        "I refuse that price",
+        "Still too costly for me",
+        "I cannot agree to that amount",
+        "Rejected, please come down more",
+        "No way, that's too much"
+      ]
+    },
+    {
+      "tag": "product_inquiry",
+      "patterns": [
+        "Does this come with a warranty?",
+        "What are the specifications of this product?",
+        "Is this item brand new or refurbished?",
+        "How many units are in stock?",
+        "When can you deliver this?",
+        "What is included in the box?",
+        "Can you share more details about the condition?",
+        "Is shipping included in the price?",
+        "What is the model year of this laptop?",
+        "Does it support fast charging?",
+        "Are there any scratches or defects?",
+        "What color options do you have?",
+        "Tell me more about this product",
+        "Is the battery health good?",
+        "Can I get an invoice with GST?",
+        "How long is the manufacturer warranty?"
+      ]
+    },
+    {
+      "tag": "budget_disclosure",
+      "patterns": [
+        "My budget is 46000",
+        "I have a strict budget of 45000",
+        "I can spend at most 48000",
+        "My maximum budget is 50000",
+        "I only have 40000 allocated for this",
+        "I'm working with a budget around 47000",
+        "My target budget is 44000",
+        "I cannot exceed my budget of 49000",
+        "My spending limit is 43000",
+        "I've set aside 46500 for this purchase",
+        "I like this laptop, but my budget is 46000",
+        "Budget-wise I am capped at 42000",
+        "I am looking to stay under 45000",
+        "My upper limit is 51000",
+        "The most I can afford is 47500",
+        "My company approved a budget of 48000"
+      ]
+    },
+    {
+      "tag": "negotiation_exit",
+      "patterns": [
+        "I'm walking away from this deal",
+        "Let's end the negotiation",
+        "Goodbye, I will look elsewhere",
+        "I'm no longer interested, thanks",
+        "Cancel this negotiation",
+        "I'm going to pass on this product",
+        "Never mind, I found another seller",
+        "Let's stop here, thank you",
+        "I quit the negotiation",
+        "Thanks, but I'm backing out",
+        "See you again, bye",
+        "I don't want to continue negotiating",
+        "Closing this chat, not buying",
+        "I am withdrawing my offer",
+        "Forget it, I'm out",
+        "Goodbye, have a nice day"
+      ]
+    }
+  ]
+}
